@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>卡片定位練習</title>
+    <style>
+        body {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+        margin: 0;
+        }
+        .card {
+        width: 300px;
+        border-radius: 0 0 12px 12px;
+        border: 1px solid #e0e0e0;
+        overflow: hidden;
+        }
+        .card-img {
+        position: relative;
+        }
+        .badge {
+        position: absolute;
+        top: 12px;
+        right: 12px;
+        background-color: red;
+        color: white;
+        padding: 4px 10px;
+        border-radius: 8px;
+        font-size: 14px;
+        font-weight: bold;
+        }
+        .card-img img {
+        width: 100%;
+        height: 200px;
+        object-fit: cover;
+        display: block;
+        }
+        .card-title {
+        font-size: 18px;
+        font-weight: bold;
+        padding: 12px 16px 4px 16px;
+        }
+
+        .card-content {
+        font-size: 14px;
+        color: #666;
+        padding: 0 16px 100px 16px;
+        line-height: 1.6;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+    <div class="card-img">
+        <img src="./image/steak.jpg" />
+        <div class="badge">hot</div>
+    </div>
+    <div class="card-title">台式鐵板牛排套餐</div>
+    <div class="card-content">
+        香煎牛排鋪在滑順炒麵上，搭配荷包蛋、青花菜，鐵板滋滋作響上桌，份量十足、CP值超高，是老饕們的經典首選。
+    </div>
+    </div>
+    
+</body>
+</html>
